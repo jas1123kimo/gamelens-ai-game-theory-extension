@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "GameLens • Strategy Lab",
+  "description": "Explore selected text as an editable two-player game. Compare best responses, incentives and Nash equilibria.",
+  "version": "1.0.0",
+  "permissions": ["contextMenus", "storage"],
+  "background": {"service_worker": "worker.js"},
+  "action": {"default_title": "Open GameLens"}
+}

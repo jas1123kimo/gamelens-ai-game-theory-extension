@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" font-family="Arial,sans-serif">
+  <title>GameLens café price war. Discounting is strictly dominant for both cafés.</title>
+  <!-- 這是教學圖。四組數值對應 game.mjs 中的 prices 範例。 -->
+  <rect width="1000" height="410" rx="24" fill="#102e32"/>
+  <g fill="#92efc6" font-size="16" font-weight="bold" letter-spacing="3">
+    <text x="44" y="58">GAMELENS  /  01</text>
+    <text x="44" y="341">NASH EQUILIBRIUM</text>
+  </g>
+  <g fill="#fff">
+    <g font-size="43" font-family="Georgia,serif">
+      <text x="44" y="137">Two cafés.</text>
+      <text x="44" y="187">One price war.</text>
+    </g>
+    <g font-size="18" fill="#cadfda">
+      <text x="44" y="240">Each café can earn more by</text>
+      <text x="44" y="267">discounting, given its rival’s choice.</text>
+    </g>
+    <text x="44" y="374" font-size="23">Discount × Discount</text>
+  </g>
+  <!-- 以列與欄分別表示兩家咖啡店的選項。 -->
+  <rect x="420" y="36" width="540" height="338" rx="19" fill="#f2f6f3"/>
+  <g text-anchor="middle" font-size="17" font-weight="bold">
+    <g fill="#7941b4"><text x="657" y="87">B · Hold</text><text x="848" y="87">B · Discount</text></g>
+    <g fill="#165bc6"><text x="492" y="176">A · Hold</text><text x="492" y="302">A · Discount</text></g>
+    <g fill="#dfe8e6">
+      <rect x="566" y="114" width="180" height="110" rx="13"/>
+      <rect x="757" y="114" width="180" height="110" rx="13"/>
+      <rect x="566" y="238" width="180" height="110" rx="13"/>
+      <rect x="757" y="238" width="180" height="110" rx="13" fill="#92efc6" stroke="#09664e" stroke-width="3"/>
+    </g>
+    <g font-size="31" fill="#102e32">
+      <text x="656" y="180">3, 3</text><text x="847" y="180">0, 5</text>
+      <text x="656" y="304">5, 0</text><text x="847" y="304">1, 1</text>
+    </g>
+  </g>
+</svg>

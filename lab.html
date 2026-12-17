@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GameLens · Strategy Lab</title>
+  <link rel="stylesheet" href="lab.css">
+  <!-- 模組會等 HTML 解析完成才執行，避免找不到按鈕。 -->
+  <script type="module" src="lab.mjs"></script>
+</head>
+<body>
+<main>
+  <header><b><span>◈</span> GameLens</b><small>STRATEGY LAB &nbsp; / &nbsp; 01</small></header>
+  <h1>What would you choose?</h1>
+  <p>Explore a two-player game. Change a payoff to see who wants to switch.</p>
+  <!-- 原文只在這一頁顯示，按下 AI 按鈕後才會送給本機模型。 -->
+  <section>
+    <label for="excerpt">01 &nbsp; SOURCE TEXT</label>
+    <textarea id="excerpt" maxlength="4000" placeholder="Paste an excerpt or select text on a webpage and right-click → Analyze with GameLens."></textarea>
+    <div class="tools">
+      <button id="ai">✦ Draft with local AI</button>
+      <button id="match">Suggest preset</button>
+      <select id="preset" aria-label="Load example">
+        <option value="">Load example…</option>
+        <option value="prices">Café price war</option>
+        <option value="trade">Tariff dilemma</option>
+        <option value="standard">Shared standards</option>
+        <option value="pennies">Matching pennies</option>
+      </select>
+    </div>
+    <p role="status" id="status">Café price war · Sample utilities are assumptions. Edit them below.</p>
+  </section>
+  <div class="layout">
+    <section>
+      <h2>02 &nbsp; PAYOFF MATRIX</h2>
+      <div id="players"></div>
+      <div id="grid"></div>
+      <p>Each cell shows <strong>A (row)</strong> first and <strong>B (column)</strong> second. A dot marks a best response. Two dots mark a Nash equilibrium.</p>
+      <button id="reset">Reset this model</button>
+    </section>
+    <!-- 計算結果由 lab.mjs 更新，螢幕閱讀器也會收到變更通知。 -->
+    <section aria-live="polite">
+      <h2>03 &nbsp; EQUILIBRIUM</h2>
+      <div id="results"></div>
+    </section>
+  </div>
+  <footer>Local analysis · Illustrative payoffs, not forecasts · Only the first 4,000 selected characters are loaded.</footer>
+</main>
+</body>
+</html>
